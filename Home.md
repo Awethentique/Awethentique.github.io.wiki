@@ -8,10 +8,10 @@ A technology enthusiast, customising his own toys and gadgets since childhood, h
 
 Key skills:
 
-DESIGN: Wire-framing & Rapid prototyping: Adobe Creative Cloud, XD, Zeplin, Sketch.
-LANGUAGES: HTML, CSS, Javascript, Typescript, Flow.
-FRAMEWORKS: ReactJS, AngularJS, Mustache, Rest API, Backbone, UnderscoreJS, Storybooks, PatternLab.
-HYBRID MOBILE APP DEVELOPMENT: Cordova/Phonegap, React Native, NativeScript, Firebase, Android Studio, Xcode.
-VERSION CONTROL & CI: Grunt/gulp, Webpack, Node, Gitlab, TFS.
-ANALYTICS: Adobe Analytics, Google Analytics, Google Webmaster Tools.
-CONTENT MANAGEMENT SYSTEMS: Vignette 7/8,OpenCMS, WordPress.
+* DESIGN: Wire-framing & Rapid prototyping: Adobe Creative Cloud, XD, Zeplin, Sketch, Figma.
+* LANGUAGES: HTML, CSS, Javascript, Typescript, Flow.
+* FRAMEWORKS: ReactJS, AngularJS, VueJs Mustache, Rest API, PugJs, Lodash, Storybooks, PatternLab.
+* HYBRID MOBILE APP DEVELOPMENT: Cordova/Phonegap, React Native, NativeScript, Firebase, Android Studio, Xcode.
+* VERSION CONTROL & CI: Grunt/gulp, Webpack, Node, Git, Gitlab, TFS.
+* ANALYTICS: Adobe Analytics, Google Analytics, Google Webmaster Tools.
+* CONTENT MANAGEMENT SYSTEMS: Vignette 7/8 ,OpenCMS, Wordpress.
